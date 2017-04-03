@@ -1,7 +1,7 @@
 Welcome to the django ip2country wiki!
 
 ## How to install :
-1. Download Zip or Clone the `ip2country` folder
+1. Download Zip or Clone the `ip2country` folder or just type : `pip install django-ip2country`
 2. Copy Folder and its contents to your django application.
 3. In `settings.py` file, `INSTALLED_APPS` variable, add : `ip2country`
 4. In `settings.py` file, `context_processors` variable, add : `ip2country.context_processors.ip2country_get_ip`
